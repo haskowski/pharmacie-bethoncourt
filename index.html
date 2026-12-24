@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pharmacie de Bethoncourt – Dr Mustafa Tekin</title>
+<meta name="description" content="Pharmacie de Bethoncourt, 1 rue du Champ du Moulin, 25200 Bethoncourt. Ouverte du lundi au samedi 8h30-19h00 non-stop. Conseils, ordonnances, vaccination, tests angine, COVID et grippe. Tél. 03 81 96 62 11.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Inter',sans-serif;background:#F4FAF6;color:#13261D}
+a{color:#1F7A4D}a:hover{color:#0F3D2E}
+h1,h2,h3{font-family:'Outfit',sans-serif;margin:0}
+@keyframes up{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes float{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-16px) rotate(8deg)}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes sway{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(8deg)}}
+@keyframes blob{0%,100%{border-radius:42% 58% 63% 37%/45% 38% 62% 55%}50%{border-radius:58% 42% 38% 62%/55% 60% 40% 45%}}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(calc(-50% - 10px))}}
+.track:hover{animation-play-state:paused}.brand{transition:transform .3s,box-shadow .3s}.brand:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(15,61,46,.12)}
+.up{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
+.d1{animation-delay:.15s}.d2{animation-delay:.3s}.d3{animation-delay:.45s}
+.reveal{animation:up linear both;animation-timeline:view();animation-range:entry 0% cover 28%}
+.card{transition:transform .35s,box-shadow .35s,background .35s}
+.card:hover{transform:translateY(-6px);box-shadow:0 20px 44px rgba(15,61,46,.13)}
+.btn{transition:transform .25s,box-shadow .25s}.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(31,122,77,.3)}
+.nav a{color:#13261D;text-decoration:none;font-weight:500}.nav a:hover{color:#1F7A4D}
+@media (max-width:760px){.avx{display:none!important}#dr-tekin h2{font-size:28px!important}header .nav{display:none!important}header>div{flex-wrap:nowrap!important;padding:12px 16px!important}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<style>@media (max-width:640px){h1{font-size:44px!important}h2{font-size:32px!important}}</style>
+</head>
+<body>
+<div style="width: 100%; overflow-x: clip">
+
+<!-- INTRO : la croix tourne et le site s'ouvre à l'intérieur -->
+<section data-ref="setIntro" style="position: relative; height: calc(min(100vh, 1000px) * 5.5); background: #0B2F23">
+<div style="position: sticky; top: 0; height: min(100vh, 1000px); overflow: hidden">
+<div style="position: absolute; inset: 0; background: radial-gradient(circle at 50% 50%, #145238 0%, #0B2F23 60%)"></div>
+<div data-ref="setRing" style="position: absolute; left: 50%; top: 50%; width: 360px; height: 360px; margin: -180px 0 0 -180px; border: 2px dashed #7EE2A8; border-radius: 50%; opacity: .45; animation: spin 24s linear infinite"></div>
+<div data-ref="setWin" style="position: absolute; inset: 0; background: linear-gradient(160deg, #F4FAF6 0%, #CDEFDB 100%); clip-path: circle(150px at 50% 50%)">
+<div data-ref="setInner" style="position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; padding: 32px; text-align: center; transform: scale(1.25)">
+<svg width="64" height="64" viewBox="0 0 24 24" aria-hidden="true" style="animation: pulse 3s ease-in-out infinite"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z" fill="#1F7A4D"></path></svg>
+<span style="background: #FFFFFF; color: #1A6B43; padding: 8px 18px; border-radius: 999px; font-size: 15px; font-weight: 600">Dr Mustafa Tekin</span>
+<p style="margin: 0; font-family: 'Outfit', sans-serif; font-size: 68px; line-height: 1.05; font-weight: 800; color: #0F3D2E; letter-spacing: -0.02em; max-width: 900px">Bienvenue à la Pharmacie de Bethoncourt</p>
+<p style="margin: 0; font-size: 20px; color: #3E5A4C">Votre santé, au cœur de notre métier.</p>
+</div>
+</div>
+<img data-ref="setLogo" src="logo.svg" alt="Logo Pharmacie de Bethoncourt" style="position: absolute; left: 50%; top: 50%; width: 300px; height: 300px; margin: -150px 0 0 -150px; border-radius: 50%; background: #FFFFFF; box-shadow: 0 30px 70px rgba(0,0,0,.35)">
+<div data-ref="setTitle" style="position: absolute; left: 0; right: 0; top: calc(50% + 200px); display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; padding: 0 24px">
+<span style="font-family: 'Outfit', sans-serif; font-size: 34px; font-weight: 700; color: #FFFFFF">Pharmacie de Bethoncourt</span>
+<span style="font-size: 16px; color: #A9D9BD">Dr Mustafa Tekin · Pharmacien</span>
+</div>
+<div data-ref="setStage" style="position: absolute; inset: 0; overflow: hidden; background: #0B2F23">
+<img data-ref="setExt" src="photos/facade.jpg" alt="Façade de la Pharmacie de Bethoncourt" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 59% 22%; transform-origin: 59.3% 79%">
+<img data-ref="setInt1" src="photos/interieur-1.jpg" alt="Intérieur de la pharmacie, rayons parapharmacie" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0">
+<img data-ref="setInt2" src="photos/interieur-2.jpg" alt="Intérieur de la pharmacie, comptoir de conseil" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0">
+<div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11,47,35,.55) 0%, rgba(11,47,35,0) 38%, rgba(11,47,35,0) 60%, rgba(11,47,35,.6) 100%)"></div>
+<div data-ref="setWelcome" style="position: absolute; left: 0; right: 0; top: 5%; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; padding: 0 24px">
+<img src="logo.svg" alt="" style="width: 64px; height: 64px; border-radius: 50%; background: #FFFFFF; padding: 4px; box-shadow: 0 10px 30px rgba(0,0,0,.3)">
+<p style="margin: 0; color: #FFFFFF; font-size: 15px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; text-shadow: 0 2px 10px rgba(0,0,0,.4)">Bienvenue à la</p>
+<p style="margin: 0; color: #FFFFFF; font-family: 'Outfit', sans-serif; font-weight: 800; font-size: clamp(34px, 5vw, 66px); line-height: 1; letter-spacing: -0.02em; text-shadow: 0 6px 30px rgba(0,0,0,.45)">Pharmacie de Bethoncourt</p>
+<p style="margin: 0; color: #E3F6EA; font-size: 17px; text-shadow: 0 2px 10px rgba(0,0,0,.5)">Dr Mustafa Tekin · Du lundi au samedi, 8h30 – 19h00 non-stop</p>
+</div>
+<p data-ref="setCap1" style="margin: 0; position: absolute; left: 0; right: 0; bottom: 18%; text-align: center; padding: 0 24px; color: #FFFFFF; font-family: 'Outfit', sans-serif; font-weight: 700; font-size: clamp(26px, 4vw, 48px); letter-spacing: -0.01em; text-shadow: 0 4px 24px rgba(0,0,0,.45); opacity: 0">Entrez, vous êtes chez vous</p>
+<p data-ref="setCap2" style="margin: 0; position: absolute; left: 0; right: 0; bottom: 18%; text-align: center; padding: 0 24px; color: #FFFFFF; font-family: 'Outfit', sans-serif; font-weight: 700; font-size: clamp(26px, 4vw, 48px); letter-spacing: -0.01em; text-shadow: 0 4px 24px rgba(0,0,0,.45); opacity: 0">Conseil, santé et bien-être sous un même toit</p>
+</div>
+<div data-ref="setHint" style="position: absolute; left: 0; right: 0; bottom: 36px; display: flex; flex-direction: column; align-items: center; gap: 8px; color: #A9D9BD; font-size: 14px; letter-spacing: .08em; text-transform: uppercase">
+<span style="color: #FFFFFF; text-shadow: 0 2px 8px rgba(0,0,0,.5)">Faites défiler pour entrer</span>
+<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#7EE2A8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="animation: float 2s ease-in-out infinite"><path d="M6 9l6 6 6-6"></path></svg>
+</div>
+</div>
+</section>
+
+<!-- NAV -->
+<header style="position: sticky; top: 0; z-index: 10; background: rgba(244,250,246,.88); backdrop-filter: blur(12px); border-bottom: 1px solid #DCEBE2">
+<div style="max-width: 1200px; margin: 0 auto; padding: 16px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="#accueil" style="display: flex; align-items: center; gap: 12px; text-decoration: none">
+<img src="logo.svg" alt="" style="width: 52px; height: 52px; border-radius: 50%; background: #FFFFFF; box-shadow: 0 4px 12px rgba(15,61,46,.15)">
+<div style="display: flex; flex-direction: column">
+<span style="font-family: 'Outfit', sans-serif; font-weight: 700; font-size: 18px; color: #0F3D2E">Pharmacie de Bethoncourt</span>
+<span style="font-size: 13px; color: #4A6357">Dr Mustafa Tekin</span>
+</div>
+</a>
+<nav class="nav" style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 15px">
+<a href="#services">Services</a>
+<a href="#gammes">Nos gammes</a>
+<a href="#marques">Marques</a>
+<a href="#equipe">L'équipe</a>
+<a href="#esprit">État d'esprit</a>
+<a href="#contact">Contact</a>
+</nav>
+<a class="btn" href="tel:+33381966211" style="background: #1F7A4D; color: #FFFFFF; text-decoration: none; padding: 12px 22px; border-radius: 999px; font-weight: 600; font-size: 15px">Appeler</a>
+</div>
+</header>
+
+<!-- HERO -->
+<section id="accueil" style="position: relative; max-width: 1200px; margin: 0 auto; padding: 80px 32px 96px; display: flex; flex-wrap: wrap; align-items: center; gap: 48px">
+<div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<span class="up" style="align-self: flex-start; background: #DDF3E6; color: #1A6B43; padding: 8px 16px; border-radius: 999px; font-size: 14px; font-weight: 600">Votre pharmacie de quartier à Bethoncourt</span>
+<h1 class="up d1" style="font-size: 64px; line-height: 1.05; font-weight: 800; color: #0F3D2E; letter-spacing: -0.02em">Prendre soin de vous,<br><span style="color: #1F7A4D">avec le sourire.</span></h1>
+<p class="up d2" style="margin: 0; font-size: 19px; line-height: 1.6; color: #3E5A4C; max-width: 520px">Conseils personnalisés, ordonnances, vaccination, bien-être au naturel : toute l'équipe du Dr Mustafa Tekin vous accueille dans un espace chaleureux, pensé pour vous et votre famille.</p>
+<div class="up d3" style="display: flex; flex-wrap: wrap; gap: 14px">
+<a class="btn" href="#services" style="background: #1F7A4D; color: #FFFFFF; text-decoration: none; padding: 16px 28px; border-radius: 999px; font-weight: 600">Découvrir nos services</a>
+<a class="btn" href="#contact" style="background: #FFFFFF; color: #0F3D2E; text-decoration: none; padding: 16px 28px; border-radius: 999px; font-weight: 600; border: 1.5px solid #BFDCCB">Horaires &amp; accès</a>
+</div>
+</div>
+<div class="up d2" style="flex: 1 1 400px; min-width: 0; height: 460px; position: relative; display: flex; align-items: center; justify-content: center">
+<div style="position: absolute; width: 400px; height: 400px; background: linear-gradient(135deg, #BEE8CF, #7CCB9C); animation: blob 12s ease-in-out infinite"></div>
+<div style="position: absolute; width: 340px; height: 340px; border: 2px dashed #1F7A4D; border-radius: 50%; opacity: .35; animation: spin 40s linear infinite"></div>
+<div style="position: relative; width: 190px; height: 190px; border-radius: 48px; background: #0F3D2E; display: flex; align-items: center; justify-content: center; box-shadow: 0 30px 60px rgba(15,61,46,.35); animation: pulse 4s ease-in-out infinite">
+<svg width="110" height="110" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z" fill="#7EE2A8"></path></svg>
+</div>
+<svg style="position: absolute; top: 30px; left: 40px; animation: float 6s ease-in-out infinite" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#1F7A4D" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M5 19c0-8 6-14 14-14 0 8-6 14-14 14z"></path><path d="M5 19l8-8"></path></svg>
+<svg style="position: absolute; bottom: 40px; right: 30px; animation: float 7s ease-in-out infinite 1s" width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="#0F3D2E" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M5 19c0-8 6-14 14-14 0 8-6 14-14 14z"></path><path d="M5 19l8-8"></path></svg>
+<div style="position: absolute; bottom: 70px; left: 10px; background: #FFFFFF; padding: 14px 18px; border-radius: 16px; box-shadow: 0 14px 30px rgba(15,61,46,.15); display: flex; align-items: center; gap: 10px; animation: float 8s ease-in-out infinite .5s">
+<span style="width: 10px; height: 10px; border-radius: 50%; background: #2FAE66"></span>
+<span style="font-weight: 600; font-size: 14px; color: #0F3D2E">Conseil sans rendez-vous</span>
+</div>
+</div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" style="background: #FFFFFF; padding: 96px 32px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 44px">
+<div class="reveal" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 640px">
+<span style="color: #1F7A4D; font-weight: 600; font-size: 14px; letter-spacing: .08em; text-transform: uppercase">Nos services phares</span>
+<h2 style="font-size: 44px; color: #0F3D2E; line-height: 1.1">Votre pharmacie vous propose</h2>
+</div>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #4A6357; max-width: 420px">Dépistages, vaccination, suivi de vos traitements : votre pharmacien est un professionnel de santé de proximité.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px">
+<div class="card reveal" style="position: relative; overflow: hidden; background: linear-gradient(150deg, #F1FAF4, #DDF3E6); border: 1px solid #CFE7D9; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 14px">
+<span style="position: absolute; right: 22px; top: 14px; font-family: 'Outfit', sans-serif; font-size: 56px; font-weight: 800; color: #1F7A4D; opacity: .12">01</span>
+<div style="width: 56px; height: 56px; border-radius: 18px; background: #1F7A4D; display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 22px rgba(31,122,77,.28)"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l9-9"></path><path d="M13 11l3-3a2.1 2.1 0 013 3l-3 3"></path><circle cx="18" cy="6" r="2"></circle><path d="M6 14l4 4"></path></svg></div>
+<h3 style="font-size: 22px; color: #0F3D2E; line-height: 1.2">Test angine &amp; test urinaire</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3E5A4C">Un dépistage rapide à la pharmacie. Si le test est positif, l&#39;antibiotique peut vous être délivré directement.</p>
+</div><div class="card reveal" style="position: relative; overflow: hidden; background: linear-gradient(150deg, #F1FAF4, #DDF3E6); border: 1px solid #CFE7D9; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 14px">
+<span style="position: absolute; right: 22px; top: 14px; font-family: 'Outfit', sans-serif; font-size: 56px; font-weight: 800; color: #1F7A4D; opacity: .12">02</span>
+<div style="width: 56px; height: 56px; border-radius: 18px; background: #1F7A4D; display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 22px rgba(31,122,77,.28)"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"></circle><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"></path></svg></div>
+<h3 style="font-size: 22px; color: #0F3D2E; line-height: 1.2">Test COVID &amp; grippe</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3E5A4C">Un résultat en quelques minutes pour savoir quoi faire, et protéger vos proches.</p>
+</div><div class="card reveal" style="position: relative; overflow: hidden; background: linear-gradient(150deg, #F1FAF4, #DDF3E6); border: 1px solid #CFE7D9; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 14px">
+<span style="position: absolute; right: 22px; top: 14px; font-family: 'Outfit', sans-serif; font-size: 56px; font-weight: 800; color: #1F7A4D; opacity: .12">03</span>
+<div style="width: 56px; height: 56px; border-radius: 18px; background: #1F7A4D; display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 22px rgba(31,122,77,.28)"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2l4 4M15 5l4 4M17 7L8 16M9 11l4 4M5 19l-3 3M8 16l-3 3"></path></svg></div>
+<h3 style="font-size: 22px; color: #0F3D2E; line-height: 1.2">Vaccination</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3E5A4C">Avec ou sans prescription : les vaccins du calendrier vaccinal, la grippe et le COVID, réalisés sur place.</p><div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="background: #FFFFFF; color: #1A6B43; border: 1px solid #CFE7D9; padding: 5px 12px; border-radius: 999px; font-size: 13px; font-weight: 600">Avec ou sans ordonnance</span></div>
+</div><div class="card reveal" style="position: relative; overflow: hidden; background: linear-gradient(150deg, #F1FAF4, #DDF3E6); border: 1px solid #CFE7D9; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 14px">
+<span style="position: absolute; right: 22px; top: 14px; font-family: 'Outfit', sans-serif; font-size: 56px; font-weight: 800; color: #1F7A4D; opacity: .12">04</span>
+<div style="width: 56px; height: 56px; border-radius: 18px; background: #1F7A4D; display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 22px rgba(31,122,77,.28)"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 00-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 00-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 000-7.8z"></path><path d="M3.5 12h4l2-3 3 6 2-3h6"></path></svg></div>
+<h3 style="font-size: 22px; color: #0F3D2E; line-height: 1.2">Accompagnement pharmaceutique</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3E5A4C">Des entretiens personnalisés pour bien vivre avec votre traitement au quotidien.</p><div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="background: #FFFFFF; color: #1A6B43; border: 1px solid #CFE7D9; padding: 5px 12px; border-radius: 999px; font-size: 13px; font-weight: 600">Asthme</span><span style="background: #FFFFFF; color: #1A6B43; border: 1px solid #CFE7D9; padding: 5px 12px; border-radius: 999px; font-size: 13px; font-weight: 600">AVK</span><span style="background: #FFFFFF; color: #1A6B43; border: 1px solid #CFE7D9; padding: 5px 12px; border-radius: 999px; font-size: 13px; font-weight: 600">AOD</span></div>
+</div><div class="card reveal" style="position: relative; overflow: hidden; background: linear-gradient(150deg, #F1FAF4, #DDF3E6); border: 1px solid #CFE7D9; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 14px">
+<span style="position: absolute; right: 22px; top: 14px; font-family: 'Outfit', sans-serif; font-size: 56px; font-weight: 800; color: #1F7A4D; opacity: .12">05</span>
+<div style="width: 56px; height: 56px; border-radius: 18px; background: #1F7A4D; display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 22px rgba(31,122,77,.28)"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="4.5" r="2.5"></circle><path d="M12 7c-2.5 0-4 2-4 4.5V15h2v6h4v-3"></path><path d="M14 10.5c2.2.4 3.5 2 3.5 4S16 18 14 18"></path></svg></div>
+<h3 style="font-size: 22px; color: #0F3D2E; line-height: 1.2">Maternité</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3E5A4C">Un accompagnement dédié aux femmes enceintes, de la grossesse aux premiers mois de bébé.</p><div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="background: #FFFFFF; color: #1A6B43; border: 1px solid #CFE7D9; padding: 5px 12px; border-radius: 999px; font-size: 13px; font-weight: 600">Femmes enceintes</span></div>
+</div><div class="card reveal" style="position: relative; overflow: hidden; background: linear-gradient(150deg, #F1FAF4, #DDF3E6); border: 1px solid #CFE7D9; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 14px">
+<span style="position: absolute; right: 22px; top: 14px; font-family: 'Outfit', sans-serif; font-size: 56px; font-weight: 800; color: #1F7A4D; opacity: .12">06</span>
+<div style="width: 56px; height: 56px; border-radius: 18px; background: #1F7A4D; display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 22px rgba(31,122,77,.28)"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"></rect><path d="M9 3v2h6V3"></path><path d="M9 12l2 2 4-4"></path><path d="M9 17h6"></path></svg></div>
+<h3 style="font-size: 22px; color: #0F3D2E; line-height: 1.2">Bilan de prévention</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3E5A4C">Un moment d&#39;échange pour faire le point sur votre santé et adopter les bons réflexes.</p>
+</div>
+</div>
+<div class="reveal" style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
+<span style="font-weight: 600; color: #4A6357; margin-right: 6px">Et aussi :</span>
+<span style="display: inline-flex; align-items: center; gap: 8px; background: #F4FAF6; border: 1px solid #DCEBE2; padding: 10px 16px; border-radius: 999px; font-size: 15px; font-weight: 500; color: #0F3D2E"><span style="width: 8px; height: 8px; border-radius: 50%; background: #2FAE66"></span>Ordonnances &amp; conseils</span><span style="display: inline-flex; align-items: center; gap: 8px; background: #F4FAF6; border: 1px solid #DCEBE2; padding: 10px 16px; border-radius: 999px; font-size: 15px; font-weight: 500; color: #0F3D2E"><span style="width: 8px; height: 8px; border-radius: 50%; background: #2FAE66"></span>Click &amp; Collect</span><span style="display: inline-flex; align-items: center; gap: 8px; background: #F4FAF6; border: 1px solid #DCEBE2; padding: 10px 16px; border-radius: 999px; font-size: 15px; font-weight: 500; color: #0F3D2E"><span style="width: 8px; height: 8px; border-radius: 50%; background: #2FAE66"></span>Livraison à domicile<sup style="color: #1F7A4D; font-weight: 700">*</sup></span><span style="display: inline-flex; align-items: center; gap: 8px; background: #F4FAF6; border: 1px solid #DCEBE2; padding: 10px 16px; border-radius: 999px; font-size: 15px; font-weight: 500; color: #0F3D2E"><span style="width: 8px; height: 8px; border-radius: 50%; background: #2FAE66"></span>Matériel médical</span>
+<p style="flex-basis: 100%; margin: 4px 0 0; font-size: 13px; line-height: 1.5; color: #4A6357"><span style="color: #1F7A4D; font-weight: 700">*</span> Selon les disponibilités de l&#39;équipe officinale, pour les patients habituels et selon les cas.</p>
+</div>
+</div>
+</section>
+
+<!-- GAMMES -->
+<section id="gammes" style="padding: 96px 32px; background: #0F3D2E; position: relative">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
+<div class="reveal" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 620px">
+<span style="color: #7EE2A8; font-weight: 600; font-size: 14px; letter-spacing: .08em; text-transform: uppercase">Nos gammes</span>
+<h2 style="font-size: 44px; color: #FFFFFF; line-height: 1.1">Un large choix, des marques de confiance</h2>
+</div>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #C3DCCD; max-width: 380px">Notre équipe vous oriente vers le produit adapté à votre peau, votre âge et vos besoins.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px">
+<div class="card reveal" style="background: #164C39; border: 1px solid #23624A; border-radius: 20px; padding: 26px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'Outfit', sans-serif; font-size: 34px; font-weight: 800; color: #7EE2A8">01</span><h3 style="font-size: 20px; color: #FFFFFF">Dermo-cosmétique</h3><p style="margin: 0; font-size: 14px; line-height: 1.55; color: #C3DCCD">Soins visage et corps, peaux sensibles, anti-âge.</p></div>
+<div class="card reveal" style="background: #164C39; border: 1px solid #23624A; border-radius: 20px; padding: 26px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'Outfit', sans-serif; font-size: 34px; font-weight: 800; color: #7EE2A8">02</span><h3 style="font-size: 20px; color: #FFFFFF">Phyto &amp; aromathérapie</h3><p style="margin: 0; font-size: 14px; line-height: 1.55; color: #C3DCCD">Plantes, huiles essentielles et solutions naturelles.</p></div>
+<div class="card reveal" style="background: #164C39; border: 1px solid #23624A; border-radius: 20px; padding: 26px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'Outfit', sans-serif; font-size: 34px; font-weight: 800; color: #7EE2A8">03</span><h3 style="font-size: 20px; color: #FFFFFF">Maman &amp; bébé</h3><p style="margin: 0; font-size: 14px; line-height: 1.55; color: #C3DCCD">Puériculture, laits infantiles, soins et allaitement.</p></div>
+<div class="card reveal" style="background: #164C39; border: 1px solid #23624A; border-radius: 20px; padding: 26px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'Outfit', sans-serif; font-size: 34px; font-weight: 800; color: #7EE2A8">04</span><h3 style="font-size: 20px; color: #FFFFFF">Nutrition &amp; compléments</h3><p style="margin: 0; font-size: 14px; line-height: 1.55; color: #C3DCCD">Vitamines, minéraux, sommeil, minceur, sport.</p></div>
+<div class="card reveal" style="background: #164C39; border: 1px solid #23624A; border-radius: 20px; padding: 26px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'Outfit', sans-serif; font-size: 34px; font-weight: 800; color: #7EE2A8">05</span><h3 style="font-size: 20px; color: #FFFFFF">Homéopathie</h3><p style="margin: 0; font-size: 14px; line-height: 1.55; color: #C3DCCD">Avec ou sans ordonnance, conseils adaptés.</p></div>
+<div class="card reveal" style="background: #164C39; border: 1px solid #23624A; border-radius: 20px; padding: 26px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'Outfit', sans-serif; font-size: 34px; font-weight: 800; color: #7EE2A8">06</span><h3 style="font-size: 20px; color: #FFFFFF">Orthopédie</h3><p style="margin: 0; font-size: 14px; line-height: 1.55; color: #C3DCCD">Contention, chevillères, genouillères, ceintures.</p></div>
+<div class="card reveal" style="background: #164C39; border: 1px solid #23624A; border-radius: 20px; padding: 26px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'Outfit', sans-serif; font-size: 34px; font-weight: 800; color: #7EE2A8">07</span><h3 style="font-size: 20px; color: #FFFFFF">Hygiène &amp; solaire</h3><p style="margin: 0; font-size: 14px; line-height: 1.55; color: #C3DCCD">Hygiène bucco-dentaire, intime, protection solaire.</p></div>
+<div class="card reveal" style="background: #164C39; border: 1px solid #23624A; border-radius: 20px; padding: 26px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'Outfit', sans-serif; font-size: 34px; font-weight: 800; color: #7EE2A8">08</span><h3 style="font-size: 20px; color: #FFFFFF">Vétérinaire</h3><p style="margin: 0; font-size: 14px; line-height: 1.55; color: #C3DCCD">Antiparasitaires et soins pour vos animaux.</p></div>
+</div>
+</div>
+</section>
+
+<!-- MARQUES -->
+<section id="marques" style="padding: 96px 0; background: #EAF6EF">
+<div class="reveal" style="max-width: 1200px; margin: 0 auto 44px; padding: 0 32px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 620px">
+<span style="color: #1F7A4D; font-weight: 600; font-size: 14px; letter-spacing: .08em; text-transform: uppercase">Nos marques partenaires</span>
+<h2 style="font-size: 44px; color: #0F3D2E; line-height: 1.1">Des laboratoires que nous connaissons bien</h2>
+</div>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A6357; max-width: 400px">Compléments alimentaires, phytothérapie, homéopathie, soins : nous sélectionnons des marques reconnues pour leur qualité.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 20px">
+<div style="overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent)"><div class="track" style="display: flex; gap: 20px; width: max-content; animation: marquee 32s linear infinite"><div class="brand" style="flex: none; width: 190px; height: 96px; padding: 14px 26px; box-sizing: border-box; border-radius: 22px; background: #FFFFFF; border: 1px solid #DCEBE2; display: flex; align-items: center; justify-content: center"><img src="logos-labos/pileje.png" alt="PiLeJe" style="max-width: 100%; max-height: 100%; object-fit: contain"></div><div class="brand" style="flex: none; width: 190px; height: 96px; padding: 14px 26px; box-sizing: border-box; border-radius: 22px; background: #FFFFFF; border: 1px solid #DCEBE2; display: flex; align-items: center; justify-content: center"><img src="logos-labos/aboca.png" alt="Aboca" style="max-width: 100%; max-height: 100%; object-fit: contain"></div><div class="brand" style="flex: none; width: 190px; height: 96px; padding: 14px 26px; box-sizing: border-box; border-radius: 22px; background: #FFFFFF; border: 1px solid #DCEBE2; display: flex; align-items: center; justify-content: center"><img src="logos-labos/lehning.png" alt="Lehning" style="max-width: 100%; max-height: 100%; object-fit: contain"></div><div class="brand" style="flex: none; width: 190px; height: 96px; padding: 14px 26px; box-sizing: border-box; border-radius: 22px; background: #FFFFFF; border: 1px solid #DCEBE2; display: flex; align-items: center; justify-content: center"><img src="logos-labos/boiron.png" alt="Boiron" style="max-width: 100%; max-height: 100%; object-fit: contain"></div><div class="brand" style="flex: none; width: 190px; height: 96px; padding: 14px 26px; box-sizing: border-box; border-radius: 22px; background: #FFFFFF; border: 1px solid #DCEBE2; display: flex; align-items: center; justify-content: center"><img src="logos-labos/bailleul.png" alt="Bailleul" style="max-width: 100%; max-height: 100%; object-fit: contain"></div><div class="brand" style="flex: none; width: 190px; height: 96px; padding: 14px 26px; box-sizing: border-box; border-radius: 22px; background: #FFFFFF; border: 1px solid #DCEBE2; display: flex; align-items: center; justify-content: center"><img src="logos-labos/cooper.png" alt="Cooper" style="max-width: 100%; max-height: 100%; object-fit: contain"></div><div class="brand" aria-hidden="true" style="flex: none; width: 190px; height: 96px; padding: 14px 26px; box-sizing: border-box; border-radius: 22px; background: #FFFFFF; border: 1px solid #DCEBE2; display: flex; align-items: center; justify-content: center"><img src="logos-labos/pileje.png" alt="" style="max-width: 100%; max-height: 100%; object-fit: contain"></div><div class="brand" aria-hidden="true" style="flex: none; width: 190px; height: 96px; padding: 14px 26px; box-sizing: border-box; border-radius: 22px; background: #FFFFFF; border: 1px solid #DCEBE2; display: flex; align-items: center; justify-content: center"><img src="logos-labos/aboca.png" alt="" style="max-width: 100%; max-height: 100%; object-fit: contain"></div><div class="brand" aria-hidden="true" style="flex: none; width: 190px; height: 96px; padding: 14px 26px; box-sizing: border-box; border-radius: 22px; background: #FFFFFF; border: 1px solid #DCEBE2; display: flex; align-items: center; justify-content: center"><img src="logos-labos/lehning.png" alt="" style="max-width: 100%; max-height: 100%; object-fit: contain"></div><div class="brand" aria-hidden="true" style="flex: none; width: 190px; height: 96px; padding: 14px 26px; box-sizing: border-box; border-radius: 22px; background: #FFFFFF; border: 1px solid #DCEBE2; display: flex; align-items: center; justify-content: center"><img src="logos-labos/boiron.png" alt="" style="max-width: 100%; max-height: 100%; object-fit: contain"></div><div class="brand" aria-hidden="true" style="flex: none; width: 190px; height: 96px; padding: 14px 26px; box-sizing: border-box; border-radius: 22px; background: #FFFFFF; border: 1px solid #DCEBE2; display: flex; align-items: center; justify-content: center"><img src="logos-labos/bailleul.png" alt="" style="max-width: 100%; max-height: 100%; object-fit: contain"></div><div class="brand" aria-hidden="true" style="flex: none; width: 190px; height: 96px; padding: 14px 26px; box-sizing: border-box; border-radius: 22px; background: #FFFFFF; border: 1px solid #DCEBE2; display: flex; align-items: center; justify-content: center"><img src="logos-labos/cooper.png" alt="" style="max-width: 100%; max-height: 100%; object-fit: contain"></div></div></div>
+<div style="overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent)"><div class="track" style="display: flex; gap: 20px; width: max-content; animation: marquee 36s linear infinite reverse"><div class="brand" style="flex: none; width: 190px; height: 96px; padding: 14px 26px; box-sizing: border-box; border-radius: 22px; background: #FFFFFF; border: 1px solid #DCEBE2; display: flex; align-items: center; justify-content: center"><img src="logos-labos/belife.png" alt="Be-Life" style="max-width: 100%; max-height: 100%; object-fit: contain"></div><div class="brand" style="flex: none; width: 190px; height: 96px; padding: 14px 26px; box-sizing: border-box; border-radius: 22px; background: #FFFFFF; border: 1px solid #DCEBE2; display: flex; align-items: center; justify-content: center"><img src="logos-labos/natform.png" alt="Nat&amp;Form" style="max-width: 100%; max-height: 100%; object-fit: contain"></div><div class="brand" style="flex: none; width: 190px; height: 96px; padding: 14px 26px; box-sizing: border-box; border-radius: 22px; background: #FFFFFF; border: 1px solid #DCEBE2; display: flex; align-items: center; justify-content: center"><img src="logos-labos/naturactive.png" alt="Naturactive" style="max-width: 100%; max-height: 100%; object-fit: contain"></div><div class="brand" style="flex: none; width: 190px; height: 96px; padding: 14px 26px; box-sizing: border-box; border-radius: 22px; background: #FFFFFF; border: 1px solid #DCEBE2; display: flex; align-items: center; justify-content: center"><img src="logos-labos/adp.png" alt="ADP" style="max-width: 100%; max-height: 100%; object-fit: contain"></div><div class="brand" style="flex: none; width: 190px; height: 96px; padding: 14px 26px; box-sizing: border-box; border-radius: 22px; background: #FFFFFF; border: 1px solid #DCEBE2; display: flex; align-items: center; justify-content: center"><img src="logos-labos/syncomed.png" alt="SyncoMed" style="max-width: 100%; max-height: 100%; object-fit: contain"></div><div class="brand" style="flex: none; width: 190px; height: 96px; padding: 14px 26px; box-sizing: border-box; border-radius: 22px; background: #FFFFFF; border: 1px solid #DCEBE2; display: flex; align-items: center; justify-content: center"><img src="logos-labos/sanofi.png" alt="Sanofi" style="max-width: 100%; max-height: 100%; object-fit: contain"></div><div class="brand" aria-hidden="true" style="flex: none; width: 190px; height: 96px; padding: 14px 26px; box-sizing: border-box; border-radius: 22px; background: #FFFFFF; border: 1px solid #DCEBE2; display: flex; align-items: center; justify-content: center"><img src="logos-labos/belife.png" alt="" style="max-width: 100%; max-height: 100%; object-fit: contain"></div><div class="brand" aria-hidden="true" style="flex: none; width: 190px; height: 96px; padding: 14px 26px; box-sizing: border-box; border-radius: 22px; background: #FFFFFF; border: 1px solid #DCEBE2; display: flex; align-items: center; justify-content: center"><img src="logos-labos/natform.png" alt="" style="max-width: 100%; max-height: 100%; object-fit: contain"></div><div class="brand" aria-hidden="true" style="flex: none; width: 190px; height: 96px; padding: 14px 26px; box-sizing: border-box; border-radius: 22px; background: #FFFFFF; border: 1px solid #DCEBE2; display: flex; align-items: center; justify-content: center"><img src="logos-labos/naturactive.png" alt="" style="max-width: 100%; max-height: 100%; object-fit: contain"></div><div class="brand" aria-hidden="true" style="flex: none; width: 190px; height: 96px; padding: 14px 26px; box-sizing: border-box; border-radius: 22px; background: #FFFFFF; border: 1px solid #DCEBE2; display: flex; align-items: center; justify-content: center"><img src="logos-labos/adp.png" alt="" style="max-width: 100%; max-height: 100%; object-fit: contain"></div><div class="brand" aria-hidden="true" style="flex: none; width: 190px; height: 96px; padding: 14px 26px; box-sizing: border-box; border-radius: 22px; background: #FFFFFF; border: 1px solid #DCEBE2; display: flex; align-items: center; justify-content: center"><img src="logos-labos/syncomed.png" alt="" style="max-width: 100%; max-height: 100%; object-fit: contain"></div><div class="brand" aria-hidden="true" style="flex: none; width: 190px; height: 96px; padding: 14px 26px; box-sizing: border-box; border-radius: 22px; background: #FFFFFF; border: 1px solid #DCEBE2; display: flex; align-items: center; justify-content: center"><img src="logos-labos/sanofi.png" alt="" style="max-width: 100%; max-height: 100%; object-fit: contain"></div></div></div>
+</div>
+</section>
+
+<!-- DR TEKIN -->
+<section id="dr-tekin" data-ref="setAvSec" style="position: relative; height: calc(min(100vh, 1000px) * 2.8); margin-top: 64px">
+<div style="position: sticky; top: 76px; height: calc(min(100vh, 1000px) - 76px); display: flex; align-items: center; padding: 0 32px; box-sizing: border-box">
+<div style="max-width: 1200px; width: 100%; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 48px">
+<div style="flex: 1 1 380px; min-width: 0">
+<div style="position: relative; width: min(100%, 440px, calc((min(100vh, 1000px) - 170px) * 0.745)); margin: 0 auto">
+<div style="position: absolute; left: 6%; right: 6%; top: 16%; bottom: 0; border-radius: 220px 220px 32px 32px; background: linear-gradient(180deg, #C9EBD7, #E6F6EC)"></div>
+<div data-ref="setHint2" style="position: absolute; left: 50%; bottom: -34px; transform: translateX(-50%); white-space: nowrap; display: flex; align-items: center; gap: 8px; color: #1F7A4D; font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1F7A4D" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="animation: float 2s ease-in-out infinite"><path d="M6 9l6 6 6-6"></path></svg>Défilez pour l&#39;habiller</div>
+<div data-ref="setPerson" style="position: relative; transform-origin: 50% 100%; -webkit-mask-image: linear-gradient(180deg, #000 88%, transparent); mask-image: linear-gradient(180deg, #000 88%, transparent)">
+<img src="avatar/chemise.png" alt="Portrait illustré du Dr Mustafa Tekin" style="display: block; width: 100%">
+<img data-ref="setCoatL" src="avatar/blouse.png" alt="" aria-hidden="true" style="position: absolute; left: 0; top: 0; width: 100%; clip-path: polygon(0% 37%, 0% 37%, 0% 100%, 0% 100%)">
+<img data-ref="setCoatR" src="avatar/blouse.png" alt="" aria-hidden="true" style="position: absolute; left: 0; top: 0; width: 100%; clip-path: polygon(100% 37%, 100% 37%, 100% 100%, 100% 100%)">
+<img data-ref="setBadge" src="avatar/blouse.png" alt="Le Dr Mustafa Tekin en blouse" style="position: absolute; left: 0; top: 0; width: 100%; opacity: 0">
+</div>
+</div>
+</div>
+<div style="flex: 1 1 420px; min-width: 0; max-width: 560px; display: flex; flex-direction: column; gap: 20px">
+<span style="color: #1F7A4D; font-weight: 600; font-size: 14px; letter-spacing: .08em; text-transform: uppercase">Votre pharmacien</span>
+<h2 style="font-size: 44px; color: #0F3D2E; line-height: 1.1">Le Dr Mustafa Tekin enfile sa blouse pour vous</h2>
+<p class="avx" style="margin: 0; font-size: 17px; line-height: 1.65; color: #4A6357">Diplômé de la Faculté de pharmacie de Besançon, le Dr Tekin est le pharmacien titulaire de la Pharmacie de Bethoncourt. Il vous accueille avec son équipe pour vous conseiller, vous écouter et vous accompagner au quotidien.</p>
+<div class="avx" style="display: flex; align-items: center; gap: 16px; background: #FFFFFF; border-radius: 20px; padding: 14px; border: 1px solid #DCEBE2; align-self: flex-start">
+<img src="dr-tekin.jpg" alt="Dr Mustafa Tekin, pharmacien" style="width: 72px; height: 72px; border-radius: 50%; object-fit: cover; object-position: 50% 8%">
+<div style="display: flex; flex-direction: column; gap: 2px; padding-right: 10px"><span style="font-family: 'Outfit', sans-serif; font-weight: 700; font-size: 18px; color: #0F3D2E">Dr Mustafa Tekin<svg width="16" height="16" viewBox="0 0 24 24" role="img" aria-label="cerise" style="display: inline-block; vertical-align: -2px; margin-left: 6px; transform-origin: 60% 10%; animation: sway 3s ease-in-out infinite"><path d="M13 3c-1 4-4 7-6 10M13 3c1 4 2 7 4 9" fill="none" stroke="#2E6B3F" stroke-width="1.6" stroke-linecap="round"></path><path d="M13 3c2-1.6 5-1.6 6.5 .4-2 1.4-4.6 1.2-6.5-.4z" fill="#3FA34D"></path><circle cx="7" cy="16.5" r="4.6" fill="#D62839"></circle><circle cx="17" cy="15.5" r="4.6" fill="#E63946"></circle><circle cx="5.6" cy="15" r="1.2" fill="#FFFFFF" opacity=".7"></circle><circle cx="15.6" cy="14" r="1.2" fill="#FFFFFF" opacity=".7"></circle></svg></span><span style="font-size: 14px; color: #1F7A4D; font-weight: 600">Pharmacien titulaire</span></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- EQUIPE -->
+<section id="equipe" style="padding: 96px 32px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
+<div class="reveal" style="display: flex; flex-direction: column; gap: 12px; max-width: 640px">
+<span style="color: #1F7A4D; font-weight: 600; font-size: 14px; letter-spacing: .08em; text-transform: uppercase">L'équipe</span>
+<h2 style="font-size: 44px; color: #0F3D2E; line-height: 1.1">Des visages familiers, à votre écoute</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px">
+<div class="card reveal" style="background: #FFFFFF; border-radius: 28px; padding: 16px; display: flex; flex-direction: column; gap: 16px">
+<img src="dr-tekin-cartoon.jpg" alt="Dr Mustafa Tekin, pharmacien titulaire" style="width: 100%; aspect-ratio: 4 / 3; border-radius: 20px; object-fit: cover; object-position: 50% 12%; background: #E9EFEB">
+<div style="padding: 0 10px 12px; display: flex; flex-direction: column; gap: 6px"><h3 style="font-size: 22px; color: #0F3D2E">Dr Mustafa Tekin<svg width="18" height="18" viewBox="0 0 24 24" role="img" aria-label="cerise" style="display: inline-block; vertical-align: -2px; margin-left: 6px; transform-origin: 60% 10%; animation: sway 3s ease-in-out infinite"><path d="M13 3c-1 4-4 7-6 10M13 3c1 4 2 7 4 9" fill="none" stroke="#2E6B3F" stroke-width="1.6" stroke-linecap="round"></path><path d="M13 3c2-1.6 5-1.6 6.5 .4-2 1.4-4.6 1.2-6.5-.4z" fill="#3FA34D"></path><circle cx="7" cy="16.5" r="4.6" fill="#D62839"></circle><circle cx="17" cy="15.5" r="4.6" fill="#E63946"></circle><circle cx="5.6" cy="15" r="1.2" fill="#FFFFFF" opacity=".7"></circle><circle cx="15.6" cy="14" r="1.2" fill="#FFFFFF" opacity=".7"></circle></svg></h3><span style="font-size: 15px; color: #1F7A4D; font-weight: 600">Pharmacien titulaire</span><p style="margin: 4px 0 0; font-size: 15px; line-height: 1.55; color: #4A6357">Diplômé de la Faculté de pharmacie de Besançon.</p></div>
+</div>
+<div class="card reveal" style="background: #FFFFFF; border-radius: 28px; padding: 16px; display: flex; flex-direction: column; gap: 16px">
+<div data-picture-slot style="width: 100%; aspect-ratio: 4 / 3; border-radius: 20px; background: #DDF3E6; color: #1A6B43; display: flex; align-items: center; justify-content: center; font-size: 14px">Photo</div>
+<div style="padding: 0 10px 12px; display: flex; flex-direction: column; gap: 6px"><h3 style="font-size: 22px; color: #0F3D2E">[PRÉNOM NOM]</h3><span style="font-size: 15px; color: #1F7A4D; font-weight: 600">Pharmacien(ne) adjoint(e)</span><p style="margin: 4px 0 0; font-size: 15px; line-height: 1.55; color: #4A6357">[Domaine de conseil : dermo, aromathérapie…]</p></div>
+</div>
+<div class="card reveal" style="background: #FFFFFF; border-radius: 28px; padding: 16px; display: flex; flex-direction: column; gap: 16px">
+<div data-picture-slot style="width: 100%; aspect-ratio: 4 / 3; border-radius: 20px; background: #DDF3E6; color: #1A6B43; display: flex; align-items: center; justify-content: center; font-size: 14px">Photo</div>
+<div style="padding: 0 10px 12px; display: flex; flex-direction: column; gap: 6px"><h3 style="font-size: 22px; color: #0F3D2E">[PRÉNOM NOM]</h3><span style="font-size: 15px; color: #1F7A4D; font-weight: 600">Préparateur(trice) en pharmacie</span><p style="margin: 4px 0 0; font-size: 15px; line-height: 1.55; color: #4A6357">[Domaine de conseil : maman &amp; bébé, orthopédie…]</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ETAT D'ESPRIT -->
+<section id="esprit" style="padding: 0 32px 96px">
+<div class="reveal" style="max-width: 1200px; margin: 0 auto; background: linear-gradient(135deg, #DDF3E6, #C2E9D2); border-radius: 36px; padding: 64px 56px; display: flex; flex-wrap: wrap; gap: 48px; position: relative; overflow: hidden">
+<svg style="position: absolute; right: -30px; top: -30px; opacity: .18; animation: spin 60s linear infinite" width="260" height="260" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z" fill="#1F7A4D"></path></svg>
+<div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 16px; position: relative">
+<span style="color: #1A6B43; font-weight: 600; font-size: 14px; letter-spacing: .08em; text-transform: uppercase">Notre état d'esprit</span>
+<h2 style="font-size: 44px; color: #0F3D2E; line-height: 1.1">Une pharmacie humaine, avant tout</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.65; color: #2E4A3C">Chaque patient est unique. Nous prenons le temps de vous écouter, de vous expliquer et de vous accompagner, dans la discrétion et la bonne humeur.</p>
+</div>
+<div style="flex: 1 1 480px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; position: relative">
+<div class="card" style="background: #FFFFFF; border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 8px"><h3 style="font-size: 19px; color: #0F3D2E">Écoute</h3><p style="margin: 0; font-size: 14px; line-height: 1.55; color: #4A6357">Un vrai temps d'échange, sans jugement.</p></div>
+<div class="card" style="background: #FFFFFF; border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 8px"><h3 style="font-size: 19px; color: #0F3D2E">Proximité</h3><p style="margin: 0; font-size: 14px; line-height: 1.55; color: #4A6357">Au cœur de Bethoncourt, au service des familles.</p></div>
+<div class="card" style="background: #FFFFFF; border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 8px"><h3 style="font-size: 19px; color: #0F3D2E">Bienveillance</h3><p style="margin: 0; font-size: 14px; line-height: 1.55; color: #4A6357">Un accueil chaleureux pour petits et grands.</p></div>
+<div class="card" style="background: #FFFFFF; border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 8px"><h3 style="font-size: 19px; color: #0F3D2E">Expertise</h3><p style="margin: 0; font-size: 14px; line-height: 1.55; color: #4A6357">Des conseils fiables et une formation continue.</p></div>
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" style="background: #FFFFFF; padding: 96px 32px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 32px">
+<div class="reveal" style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<span style="color: #1F7A4D; font-weight: 600; font-size: 14px; letter-spacing: .08em; text-transform: uppercase">Nous trouver</span>
+<h2 style="font-size: 44px; color: #0F3D2E; line-height: 1.1">Passez nous voir</h2>
+<div style="display: flex; flex-direction: column; gap: 18px; font-size: 16px; line-height: 1.5; color: #2E4A3C">
+<div style="display: flex; gap: 14px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1F7A4D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6-7-12a7 7 0 0114 0c0 6-7 12-7 12z"></path><circle cx="12" cy="9" r="2.5"></circle></svg><span>1 rue du Champ du Moulin<br>25200 Bethoncourt</span></div>
+<div style="display: flex; gap: 14px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1F7A4D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"></path></svg><a href="tel:+33381966211" style="font-weight: 600; text-decoration: none">03 81 96 62 11</a></div>
+<div style="display: flex; gap: 14px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1F7A4D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg><a href="mailto:pharmaciedebethoncourt@gmail.com" style="font-weight: 600; text-decoration: none; word-break: break-all">pharmaciedebethoncourt@gmail.com</a></div>
+<div style="display: flex; gap: 14px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1F7A4D" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 18V8a3 3 0 013-3h10a3 3 0 013 3v10M4 14h16M8 18v2M16 18v2"></path></svg><span>Arrêt de bus à proximité : Bethoncourt – La Colombière</span></div>
+</div>
+<a class="btn" href="https://maps.google.com/?q=Pharmacie+de+Bethoncourt+rue+du+Champ+du+Moulin+25200+Bethoncourt" style="align-self: flex-start; background: #1F7A4D; color: #FFFFFF; text-decoration: none; padding: 16px 28px; border-radius: 999px; font-weight: 600">Itinéraire</a>
+</div>
+<div class="reveal" style="flex: 1 1 420px; min-width: 0; background: #F4FAF6; border-radius: 28px; padding: 36px; display: flex; flex-direction: column; gap: 6px">
+<h3 style="font-size: 24px; color: #0F3D2E; margin-bottom: 14px">Horaires d'ouverture</h3>
+<div style="display: flex; justify-content: space-between; padding: 14px 0; border-bottom: 1px solid #DCEBE2; font-size: 16px"><span style="color: #2E4A3C">Lundi – Vendredi</span><span style="font-weight: 600; color: #0F3D2E">8h30 – 19h00</span></div>
+<div style="display: flex; justify-content: space-between; padding: 14px 0; border-bottom: 1px solid #DCEBE2; font-size: 16px"><span style="color: #2E4A3C">Samedi</span><span style="font-weight: 600; color: #0F3D2E">8h30 – 19h00</span></div>
+<div style="display: flex; justify-content: space-between; padding: 14px 0; border-bottom: 1px solid #DCEBE2; font-size: 16px"><span style="color: #2E4A3C">Sans interruption</span><span style="font-weight: 600; color: #0F3D2E">Non-stop</span></div>
+<div style="display: flex; justify-content: space-between; padding: 14px 0; font-size: 16px"><span style="color: #2E4A3C">Dimanche</span><span style="font-weight: 600; color: #0F3D2E">Fermé (hors gardes)</span></div>
+<p style="margin: 14px 0 0; font-size: 14px; line-height: 1.5; color: #4A6357">Pharmacie de garde : composez le 32 37.</p>
+</div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer style="background: #0F3D2E; color: #C3DCCD; padding: 36px 32px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 14px">
+<span>© 2026 Pharmacie de Bethoncourt – Dr Mustafa Tekin</span>
+<span>En cas d'urgence vitale, composez le 15</span>
+</div>
+</footer>
+
+</div>
+<script>
+class DCLogic{constructor(){this.props={};this.state={}}setState(){}}
+class Component extends DCLogic {
+update() {
+this.raf = 0;
+this.updateAvatar();
+var intro = this.intro, win = this.win;
+if (!intro || !win) return;
+var rect = intro.getBoundingClientRect();
+var stickyH = win.offsetHeight || 800;
+var total = Math.max(1, rect.height - stickyH);
+var P = Math.min(1, Math.max(0, -rect.top / total));
+var ph = function (a, b) { var t = Math.min(1, Math.max(0, (P - a) / (b - a))); return t * t * (3 - 2 * t); };
+if (this.ext) { this.ext.style.transform = 'scale(' + (1 + 2.6 * ph(0.03, 0.36)) + ')'; this.ext.style.opacity = String(1 - ph(0.28, 0.38)); }
+if (this.int1) { this.int1.style.opacity = String(ph(0.28, 0.38)); this.int1.style.transform = 'scale(' + (1.35 - 0.3 * ph(0.28, 0.56)) + ')'; }
+if (this.int2) { this.int2.style.opacity = String(ph(0.48, 0.57)); this.int2.style.transform = 'scale(' + (1.25 - 0.2 * ph(0.48, 0.7)) + ')'; }
+if (this.welcome) { this.welcome.style.opacity = String(1 - ph(0.03, 0.14)); this.welcome.style.transform = 'translateY(' + (-50 * ph(0.03, 0.14)) + 'px)'; }
+if (this.cap1) { this.cap1.style.opacity = String(ph(0.33, 0.4) * (1 - ph(0.47, 0.52))); this.cap1.style.transform = 'translateY(' + (20 * (1 - ph(0.33, 0.4))) + 'px)'; }
+if (this.cap2) { this.cap2.style.opacity = String(ph(0.54, 0.6) * (1 - ph(0.66, 0.7))); this.cap2.style.transform = 'translateY(' + (20 * (1 - ph(0.54, 0.6))) + 'px)'; }
+if (this.stage) { this.stage.style.opacity = String(1 - ph(0.68, 0.76)); this.stage.style.visibility = P > 0.765 ? 'hidden' : 'visible'; }
+var p = Math.min(1, Math.max(0, (P - 0.74) / 0.26));
+
+var e = p * p * (3 - 2 * p);
+var r = 150 * Math.pow(10, Math.pow(p, 1.3));
+win.style.clipPath = p >= 0.995 ? 'none' : 'circle(' + r.toFixed(1) + 'px at 50% 50%)';
+if (this.logo) {
+this.logo.style.transform = 'rotate(' + (e * 360).toFixed(1) + 'deg) scale(' + (r / 150).toFixed(3) + ')';
+this.logo.style.opacity = String(Math.min(1, Math.max(0, 1 - (p - 0.12) / 0.38)));
+}
+if (this.inner) this.inner.style.transform = 'scale(' + (1.25 - 0.25 * e) + ')';
+var fade = String(Math.max(0, 1 - p * 5));
+if (this.title) this.title.style.opacity = fade;
+if (this.hint) this.hint.style.opacity = String(Math.max(0, 1 - P * 12));
+if (this.ring) this.ring.style.opacity = String(Math.max(0, 0.45 - p * 2));
+}
+updateAvatar() {
+var sec = this.avSec; if (!sec) return;
+var vh = window.innerHeight || 800, r = sec.getBoundingClientRect();
+var stH = Math.min(vh, 1000) - 76;
+var q = Math.min(1, Math.max(0, (76 - r.top) / Math.max(1, r.height - stH)));
+var seg = function (a, b) { var t = Math.min(1, Math.max(0, (q - a) / (b - a))); return t * t * (3 - 2 * t); };
+var mv = seg(0.02, 0.18), l = seg(0.22, 0.62), b = seg(0.66, 0.84);
+if (this.hint2) this.hint2.style.opacity = String(1 - seg(0.2, 0.4));
+if (this.person) this.person.style.transform = 'translateY(' + (30 * (1 - mv)) + 'px) rotate(' + (-3 * (1 - mv)) + 'deg) scale(' + (0.95 + 0.05 * mv) + ')';
+var X = (50.5 * l).toFixed(2);
+if (this.coatL) this.coatL.style.clipPath = 'polygon(0% 37%, ' + X + '% 37%, ' + X + '% 100%, 0% 100%)';
+if (this.coatR) this.coatR.style.clipPath = 'polygon(' + (100 - X) + '% 37%, 100% 37%, 100% 100%, ' + (100 - X) + '% 100%)';
+if (this.badge) this.badge.style.opacity = String(b);
+}
+componentDidMount() {
+var self = this;
+this.onScroll = function () { if (!self.raf) self.raf = requestAnimationFrame(function () { self.update(); }); };
+window.addEventListener('scroll', this.onScroll, true);
+window.addEventListener('resize', this.onScroll);
+this.onScroll();
+}
+componentWillUnmount() {
+window.removeEventListener('scroll', this.onScroll, true);
+window.removeEventListener('resize', this.onScroll);
+if (this.raf) cancelAnimationFrame(this.raf);
+}
+renderVals() {
+var self = this;
+return {
+setIntro: function (el) { self.intro = el; },
+setWin: function (el) { self.win = el; },
+setInner: function (el) { self.inner = el; },
+setTitle: function (el) { self.title = el; },
+setHint: function (el) { self.hint = el; },
+setRing: function (el) { self.ring = el; },
+setLogo: function (el) { self.logo = el; },
+setStage: function (el) { self.stage = el; },
+setExt: function (el) { self.ext = el; },
+setInt1: function (el) { self.int1 = el; },
+setInt2: function (el) { self.int2 = el; },
+setWelcome: function (el) { self.welcome = el; },
+setCap1: function (el) { self.cap1 = el; },
+setCap2: function (el) { self.cap2 = el; },
+setAvSec: function (el) { self.avSec = el; },
+setCoatL: function (el) { self.coatL = el; },
+setCoatR: function (el) { self.coatR = el; },
+setPerson: function (el) { self.person = el; },
+setHint2: function (el) { self.hint2 = el; },
+setSmile: function (el) { self.smile = el; },
+setBadge: function (el) { self.badge = el; }
+};
+}
+}
+
+(function(){var c=new Component();var v=c.renderVals();
+document.querySelectorAll('[data-ref]').forEach(function(el){var f=v[el.getAttribute('data-ref')];if(f)f(el)});
+c.componentDidMount();})();
+</script>
+</body>
+</html>
